@@ -1,0 +1,10 @@
+project_name             = "digital-twin"
+environment              = "dev"
+lambda_timeout           = 300
+api_throttle_burst_limit = 10
+api_throttle_rate_limit  = 5
+use_custom_domain        = false
+root_domain              = ""
+grok_enabled             = true
+grok_model               = "grok-4-1-fast-reasoning"
+openai_model             = "gpt-4o-mini"

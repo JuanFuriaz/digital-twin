@@ -1,0 +1,21 @@
+{
+  "full_name": "Your Full Name",
+  "name": "Your Nickname",
+  "current_role": "Your Current Job Title",
+  "location": "City, Country",
+  "email": "your.email@example.com",
+  "linkedin": "linkedin.com/in/yourprofile",
+  "specialties": [
+    "Specialty 1",
+    "Specialty 2",
+    "Specialty 3"
+  ],
+  "years_experience": 10,
+  "education": [
+    {
+      "degree": "Your Degree",
+      "institution": "Your University",
+      "year": "2020"
+    }
+  ]
+}

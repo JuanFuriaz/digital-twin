@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+openai
+python-dotenv
+python-multipart
+openai-agents
+boto3
+pypdf
+mangum
